@@ -1,0 +1,23 @@
+{
+  "name": "feedspace-bdd-cucumber-pom",
+  "version": "1.0.0",
+  "description": "Feedspace Import Reviews Automation using Playwright and Cucumber",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:report": "cucumber-js --format html:cucumber-report.html"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.40.0",
+    "chai": "^6.2.1"
+  }
+}
