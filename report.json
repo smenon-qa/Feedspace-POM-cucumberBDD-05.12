@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 437594299
+              "duration": 239386999
             }
           },
           {
@@ -27,7 +27,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 6191706799
+              "duration": 6962617000
             }
           },
           {
@@ -40,7 +40,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 5714132900
+              "duration": 3019723600
             }
           },
           {
@@ -53,7 +53,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2447106400
+              "duration": 2115364700
             }
           },
           {
@@ -66,7 +66,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 6466138500
+              "duration": 3489953999
             }
           },
           {
@@ -79,7 +79,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2114563199
+              "duration": 2046800999
             }
           },
           {
@@ -92,7 +92,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 3015863499
+              "duration": 3012185600
             }
           },
           {
@@ -105,7 +105,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 2010728900
+              "duration": 2003615900
             }
           },
           {
@@ -118,7 +118,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 149489400
+              "duration": 85614900
             }
           },
           {
@@ -131,355 +131,43 @@
             },
             "result": {
               "status": "passed",
-              "duration": 3015665400
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 16,
-            "name": "I click on the Import option",
-            "match": {
-              "location": "step-definitions\\importSteps.js:7"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 2215078000
+              "duration": 3014324100
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 17,
-            "name": "I navigate to the Import Reviews page",
+            "line": 83,
+            "name": "I click on the Pages link",
             "match": {
-              "location": "step-definitions\\importSteps.js:12"
+              "location": "step-definitions\\importSteps.js:124"
             },
             "result": {
               "status": "passed",
-              "duration": 2121800
+              "duration": 120025799
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 18,
-            "name": "I select the import platform \"Import from Web Link\"",
+            "line": 84,
+            "name": "I click on the Create Page button",
             "match": {
-              "location": "step-definitions\\importSteps.js:17"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1209918700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 19,
-            "name": "I read the JSON file, find the URL for platform \"Weblink\", and enter it into the URL text box",
-            "match": {
-              "location": "step-definitions\\importSteps.js:22"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 72295999
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 20,
-            "name": "I click on the Import Reviews button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:35"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 278775700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 21,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 62644638899
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 24,
-            "name": "I select the platform \"X (Twitter) Post\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 201084499
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 25,
-            "name": "I read the JSON file and enter the URL for \"X (Twitter) Post\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 34652900
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 26,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 210041100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 27,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 12199176000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 30,
-            "name": "I select the platform \"facebookpost\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 205194300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 31,
-            "name": "I read the JSON file and enter the URL for \"facebookpost\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 124820299
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 32,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 195116799
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 33,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 3029214600
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 36,
-            "name": "I select the platform \"instagram Post\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 223500599
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 37,
-            "name": "I read the JSON file and enter the URL for \"instagram Post\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 70878700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 38,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 261944499
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 39,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 6432650400
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 42,
-            "name": "I select the platform \"threads Post\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 651746899
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 43,
-            "name": "I read the JSON file and enter the URL for \"threads Post\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 62462400
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 44,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 304961600
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 45,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 2355045899
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 49,
-            "name": "I select the platform \"linkedinPost\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 289241399
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 50,
-            "name": "I read the JSON file and enter the URL for \"linkedinPost\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 79104800
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 51,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 217370300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 52,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
+              "location": "step-definitions\\importSteps.js:134"
             },
             "result": {
               "status": "failed",
-              "duration": 122006912400,
-              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#linkedin-information-section > div > div.max-w-sm.mx-auto.platform-info-box > p.mb-5.text-sm.text-gray-500.dark\\\\:text-neutral-500.platform-other-info-box').first()\nExpected pattern: \u001b[32m/successfully imported/i\u001b[39m\nReceived string:  \u001b[31m\"Please double check your URL, looks like it's wrong or chat with support team now\"\u001b[39m\nTimeout: 120000ms\n\nCall log:\n\u001b[2m  - Expect \"to.have.text\" with timeout 120000ms\u001b[22m\n\u001b[2m  - waiting for locator('#linkedin-information-section > div > div.max-w-sm.mx-auto.platform-info-box > p.mb-5.text-sm.text-gray-500.dark\\\\:text-neutral-500.platform-other-info-box').first()\u001b[22m\n\u001b[2m    122 × locator resolved to <p class=\"mb-5 text-sm text-gray-500 dark:text-neutral-500 platform-other-info-box\">Please double check your URL, looks like it's wro…</p>\u001b[22m\n\u001b[2m        - unexpected value \"Please double check your URL, looks like it's wrong or chat with support team now\"\u001b[22m\n\n    at Proxy.<anonymous> (C:\\Playwright\\Feedspace-BDDcucumber-POM05.12\\node_modules\\playwright\\lib\\matchers\\expect.js:224:24)\n    at ImportPage.verifySuccessMessage (C:\\Playwright\\Feedspace-BDDcucumber-POM05.12\\pages\\ImportPage.js:178:38)\n    at async World.<anonymous> (C:\\Playwright\\Feedspace-BDDcucumber-POM05.12\\step-definitions\\importSteps.js:42:5)"
+              "duration": 28391092700,
+              "error_message": "locator.allInnerTexts: Target page, context or browser has been closed\n    at PagesPage.clickCreatePageButton (C:\\Playwright\\Feedspace-BDDcucumber-POM05.12\\pages\\PagesPage.js:26:63)\n    at async World.<anonymous> (C:\\Playwright\\Feedspace-BDDcucumber-POM05.12\\step-definitions\\importSteps.js:137:9)"
             }
           },
           {
             "arguments": [],
-            "keyword": "When ",
-            "line": 55,
-            "name": "I select the platform \"youtubevideo\"",
+            "keyword": "And ",
+            "line": 85,
+            "name": "I select the first 5 reviews",
             "match": {
-              "location": "step-definitions\\importSteps.js:45"
+              "location": "step-definitions\\importSteps.js:144"
             },
             "result": {
               "status": "skipped",
@@ -489,10 +177,10 @@
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 56,
-            "name": "I read the JSON file and enter the URL for \"youtubevideo\"",
+            "line": 86,
+            "name": "I click on Save and Next button",
             "match": {
-              "location": "step-definitions\\importSteps.js:50"
+              "location": "step-definitions\\importSteps.js:154"
             },
             "result": {
               "status": "skipped",
@@ -502,36 +190,10 @@
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 57,
-            "name": "I click on the Import Post button",
+            "line": 87,
+            "name": "I click on Save and Next button",
             "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 58,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 61,
-            "name": "I select the platform \"tiktokvideo\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
+              "location": "step-definitions\\importSteps.js:154"
             },
             "result": {
               "status": "skipped",
@@ -541,192 +203,10 @@
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 62,
-            "name": "I read the JSON file and enter the URL for \"tiktokvideo\"",
+            "line": 88,
+            "name": "I click on Save and Share button",
             "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 63,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 64,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 67,
-            "name": "I select the platform \"redditpost\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 68,
-            "name": "I read the JSON file and enter the URL for \"redditpost\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 69,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 70,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 73,
-            "name": "I select the platform \"redditcomment\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 74,
-            "name": "I read the JSON file and enter the URL for \"redditcomment\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 75,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 76,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 78,
-            "name": "I select the platform \"Facebook Reviews\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:45"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 79,
-            "name": "I read the JSON file and enter the URL for \"Facebook Reviews\"",
-            "match": {
-              "location": "step-definitions\\importSteps.js:50"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 80,
-            "name": "I click on the Import Post button",
-            "match": {
-              "location": "step-definitions\\importSteps.js:63"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 81,
-            "name": "I verify that the import success message appears",
-            "match": {
-              "location": "step-definitions\\importSteps.js:40"
+              "location": "step-definitions\\importSteps.js:164"
             },
             "result": {
               "status": "skipped",
@@ -738,7 +218,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 121437700
+              "duration": 28357799
             }
           }
         ],

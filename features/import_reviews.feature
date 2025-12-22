@@ -79,3 +79,10 @@ Feature: Import Reviews
     And I read the JSON file and enter the URL for "Facebook Reviews"
     And I click on the Import Post button
     Then I verify that the import success message appears
+    And I close the import modal
+    And I click on the Pages link
+    And I click on the Create Page button
+    And I select the first 5 reviews
+    And I click on Save and Next button
+    And I click on Save and Next button
+    And I click on Save and Share button
